@@ -19,8 +19,8 @@ After logging in, the extension refreshes the available free models from `https:
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
